@@ -1,0 +1,27 @@
+[package]
+name = "wayland-cast-notify"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+description = "Wayland daemon that draws a border around the screen region currently being captured by a screencast"
+
+[dependencies]
+anyhow = "1"
+calloop = "0.14"
+calloop-wayland-source = "0.4"
+cosmic-text = "0.19"
+directories = "6"
+futures-util = "0.3"
+libspa = "0.9"
+pipewire = "0.9"
+serde = { version = "1", features = ["derive"] }
+smithay-client-toolkit = "0.20"
+tiny-skia = "0.12"
+tokio = { version = "1", features = ["rt", "macros", "sync"] }
+toml = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+wayland-client = "0.31"
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }
+zbus = { version = "5", default-features = false, features = ["tokio"] }
